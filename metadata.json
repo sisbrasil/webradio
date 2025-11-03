@@ -1,0 +1,5 @@
+{
+  "name": "Webradio Player",
+  "description": "A sleek and modern web radio player with internal stream support and WhatsApp integration for music requests, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
